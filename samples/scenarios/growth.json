@@ -1,0 +1,309 @@
+{
+  "name": "growth",
+  "synthetic": true,
+  "description": "Two apps growing. FocusFlow adds a widget, NoteSnap launches in August.",
+  "rows": [
+    {
+      "month": "2026-05",
+      "app": "FocusFlow",
+      "kind": "charge",
+      "usd": 59.8,
+      "purchases": 20,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "FocusFlow",
+      "kind": "fee",
+      "usd": -8.97,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "FocusFlow",
+      "kind": "tax",
+      "usd": -1.2,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "FocusFlow",
+      "kind": "charge",
+      "usd": 83.72,
+      "purchases": 28,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "FocusFlow",
+      "kind": "fee",
+      "usd": -12.56,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "FocusFlow",
+      "kind": "tax",
+      "usd": -1.67,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "FocusFlow",
+      "kind": "charge",
+      "usd": 104.65,
+      "purchases": 35,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "FocusFlow",
+      "kind": "fee",
+      "usd": -15.7,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "FocusFlow",
+      "kind": "tax",
+      "usd": -2.09,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "FocusFlow",
+      "kind": "charge",
+      "usd": 131.56,
+      "purchases": 44,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "FocusFlow",
+      "kind": "fee",
+      "usd": -19.73,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "FocusFlow",
+      "kind": "tax",
+      "usd": -2.63,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "FocusFlow",
+      "kind": "charge",
+      "usd": 155.48,
+      "purchases": 52,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "FocusFlow",
+      "kind": "fee",
+      "usd": -23.32,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "FocusFlow",
+      "kind": "tax",
+      "usd": -3.11,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "FocusFlow",
+      "kind": "charge",
+      "usd": 182.39,
+      "purchases": 61,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "FocusFlow",
+      "kind": "fee",
+      "usd": -27.36,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "FocusFlow",
+      "kind": "tax",
+      "usd": -3.65,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "NoteSnap",
+      "kind": "charge",
+      "usd": 0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "NoteSnap",
+      "kind": "fee",
+      "usd": -0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "NoteSnap",
+      "kind": "tax",
+      "usd": -0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "NoteSnap",
+      "kind": "charge",
+      "usd": 0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "NoteSnap",
+      "kind": "fee",
+      "usd": -0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "NoteSnap",
+      "kind": "tax",
+      "usd": -0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "NoteSnap",
+      "kind": "charge",
+      "usd": 11.94,
+      "purchases": 6,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "NoteSnap",
+      "kind": "fee",
+      "usd": -1.79,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "NoteSnap",
+      "kind": "tax",
+      "usd": -0.24,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "NoteSnap",
+      "kind": "charge",
+      "usd": 21.89,
+      "purchases": 11,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "NoteSnap",
+      "kind": "fee",
+      "usd": -3.28,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "NoteSnap",
+      "kind": "tax",
+      "usd": -0.44,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "NoteSnap",
+      "kind": "charge",
+      "usd": 29.85,
+      "purchases": 15,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "NoteSnap",
+      "kind": "fee",
+      "usd": -4.48,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "NoteSnap",
+      "kind": "tax",
+      "usd": -0.6,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "NoteSnap",
+      "kind": "charge",
+      "usd": 37.81,
+      "purchases": 19,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "NoteSnap",
+      "kind": "fee",
+      "usd": -5.67,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "NoteSnap",
+      "kind": "tax",
+      "usd": -0.76,
+      "purchases": 0,
+      "events": 0
+    }
+  ],
+  "releases": [
+    {
+      "app": "FocusFlow",
+      "version": "2.0",
+      "date": "2026-07-03",
+      "note": "Home screen widget"
+    },
+    {
+      "app": "NoteSnap",
+      "version": "1.0",
+      "date": "2026-08-01",
+      "note": "First release"
+    }
+  ]
+}
