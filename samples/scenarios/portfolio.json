@@ -1,0 +1,629 @@
+{
+  "name": "portfolio",
+  "synthetic": true,
+  "description": "Four apps side by side: the full dashboard view judges see first.",
+  "rows": [
+    {
+      "month": "2026-05",
+      "app": "FocusFlow",
+      "kind": "charge",
+      "usd": 59.8,
+      "purchases": 20,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "FocusFlow",
+      "kind": "fee",
+      "usd": -8.97,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "FocusFlow",
+      "kind": "tax",
+      "usd": -1.2,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "FocusFlow",
+      "kind": "charge",
+      "usd": 83.72,
+      "purchases": 28,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "FocusFlow",
+      "kind": "fee",
+      "usd": -12.56,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "FocusFlow",
+      "kind": "tax",
+      "usd": -1.67,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "FocusFlow",
+      "kind": "charge",
+      "usd": 104.65,
+      "purchases": 35,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "FocusFlow",
+      "kind": "fee",
+      "usd": -15.7,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "FocusFlow",
+      "kind": "tax",
+      "usd": -2.09,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "FocusFlow",
+      "kind": "charge",
+      "usd": 131.56,
+      "purchases": 44,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "FocusFlow",
+      "kind": "fee",
+      "usd": -19.73,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "FocusFlow",
+      "kind": "tax",
+      "usd": -2.63,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "FocusFlow",
+      "kind": "charge",
+      "usd": 155.48,
+      "purchases": 52,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "FocusFlow",
+      "kind": "fee",
+      "usd": -23.32,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "FocusFlow",
+      "kind": "tax",
+      "usd": -3.11,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "FocusFlow",
+      "kind": "charge",
+      "usd": 182.39,
+      "purchases": 61,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "FocusFlow",
+      "kind": "fee",
+      "usd": -27.36,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "FocusFlow",
+      "kind": "tax",
+      "usd": -3.65,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "ClipCraft",
+      "kind": "charge",
+      "usd": 139.6,
+      "purchases": 40,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "ClipCraft",
+      "kind": "fee",
+      "usd": -20.94,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "ClipCraft",
+      "kind": "tax",
+      "usd": -2.79,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "ClipCraft",
+      "kind": "charge",
+      "usd": 146.58,
+      "purchases": 42,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "ClipCraft",
+      "kind": "fee",
+      "usd": -21.99,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "ClipCraft",
+      "kind": "tax",
+      "usd": -2.93,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "ClipCraft",
+      "kind": "refund",
+      "usd": -3.49,
+      "purchases": 0,
+      "events": 1
+    },
+    {
+      "month": "2026-07",
+      "app": "ClipCraft",
+      "kind": "charge",
+      "usd": 143.09,
+      "purchases": 41,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "ClipCraft",
+      "kind": "fee",
+      "usd": -21.46,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "ClipCraft",
+      "kind": "tax",
+      "usd": -2.86,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "ClipCraft",
+      "kind": "charge",
+      "usd": 150.07,
+      "purchases": 43,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "ClipCraft",
+      "kind": "fee",
+      "usd": -22.51,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "ClipCraft",
+      "kind": "tax",
+      "usd": -3.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "ClipCraft",
+      "kind": "refund",
+      "usd": -3.49,
+      "purchases": 0,
+      "events": 1
+    },
+    {
+      "month": "2026-09",
+      "app": "ClipCraft",
+      "kind": "charge",
+      "usd": 153.56,
+      "purchases": 44,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "ClipCraft",
+      "kind": "fee",
+      "usd": -23.03,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "ClipCraft",
+      "kind": "tax",
+      "usd": -3.07,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "ClipCraft",
+      "kind": "refund",
+      "usd": -6.98,
+      "purchases": 0,
+      "events": 2
+    },
+    {
+      "month": "2026-10",
+      "app": "ClipCraft",
+      "kind": "charge",
+      "usd": 59.33,
+      "purchases": 17,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "ClipCraft",
+      "kind": "fee",
+      "usd": -8.9,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "ClipCraft",
+      "kind": "tax",
+      "usd": -1.19,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "ClipCraft",
+      "kind": "refund",
+      "usd": -13.96,
+      "purchases": 0,
+      "events": 4
+    },
+    {
+      "month": "2026-05",
+      "app": "PixelPal",
+      "kind": "charge",
+      "usd": 29.7,
+      "purchases": 30,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "PixelPal",
+      "kind": "fee",
+      "usd": -4.46,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "PixelPal",
+      "kind": "tax",
+      "usd": -0.59,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "PixelPal",
+      "kind": "charge",
+      "usd": 25.74,
+      "purchases": 26,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "PixelPal",
+      "kind": "fee",
+      "usd": -3.86,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "PixelPal",
+      "kind": "tax",
+      "usd": -0.51,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "PixelPal",
+      "kind": "charge",
+      "usd": 21.78,
+      "purchases": 22,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "PixelPal",
+      "kind": "fee",
+      "usd": -3.27,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "PixelPal",
+      "kind": "tax",
+      "usd": -0.44,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "PixelPal",
+      "kind": "charge",
+      "usd": 14.85,
+      "purchases": 15,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "PixelPal",
+      "kind": "fee",
+      "usd": -2.23,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "PixelPal",
+      "kind": "tax",
+      "usd": -0.3,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "PixelPal",
+      "kind": "charge",
+      "usd": 8.91,
+      "purchases": 9,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "PixelPal",
+      "kind": "fee",
+      "usd": -1.34,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "PixelPal",
+      "kind": "tax",
+      "usd": -0.18,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "PixelPal",
+      "kind": "charge",
+      "usd": 5.94,
+      "purchases": 6,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "PixelPal",
+      "kind": "fee",
+      "usd": -0.89,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "PixelPal",
+      "kind": "tax",
+      "usd": -0.12,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "NoteSnap",
+      "kind": "charge",
+      "usd": 0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "NoteSnap",
+      "kind": "fee",
+      "usd": -0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "NoteSnap",
+      "kind": "tax",
+      "usd": -0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "NoteSnap",
+      "kind": "charge",
+      "usd": 0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "NoteSnap",
+      "kind": "fee",
+      "usd": -0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "NoteSnap",
+      "kind": "tax",
+      "usd": -0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "NoteSnap",
+      "kind": "charge",
+      "usd": 11.94,
+      "purchases": 6,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "NoteSnap",
+      "kind": "fee",
+      "usd": -1.79,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "NoteSnap",
+      "kind": "tax",
+      "usd": -0.24,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "NoteSnap",
+      "kind": "charge",
+      "usd": 21.89,
+      "purchases": 11,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "NoteSnap",
+      "kind": "fee",
+      "usd": -3.28,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "NoteSnap",
+      "kind": "tax",
+      "usd": -0.44,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "NoteSnap",
+      "kind": "charge",
+      "usd": 29.85,
+      "purchases": 15,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "NoteSnap",
+      "kind": "fee",
+      "usd": -4.48,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "NoteSnap",
+      "kind": "tax",
+      "usd": -0.6,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "NoteSnap",
+      "kind": "charge",
+      "usd": 37.81,
+      "purchases": 19,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "NoteSnap",
+      "kind": "fee",
+      "usd": -5.67,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "NoteSnap",
+      "kind": "tax",
+      "usd": -0.76,
+      "purchases": 0,
+      "events": 0
+    }
+  ],
+  "releases": [
+    {
+      "app": "ClipCraft",
+      "version": "4.0",
+      "date": "2026-10-06",
+      "note": "Stricter paywall, weekly plan removed"
+    },
+    {
+      "app": "NoteSnap",
+      "version": "1.0",
+      "date": "2026-08-01",
+      "note": "First release"
+    }
+  ]
+}
