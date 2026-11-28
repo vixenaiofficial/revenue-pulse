@@ -1,0 +1,159 @@
+{
+  "name": "churn",
+  "synthetic": true,
+  "description": "PixelPal's monthly subscribers leave one by one. No purchases in October.",
+  "rows": [
+    {
+      "month": "2026-05",
+      "app": "PixelPal",
+      "kind": "charge",
+      "usd": 29.7,
+      "purchases": 30,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "PixelPal",
+      "kind": "fee",
+      "usd": -4.46,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "PixelPal",
+      "kind": "tax",
+      "usd": -0.59,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "PixelPal",
+      "kind": "charge",
+      "usd": 25.74,
+      "purchases": 26,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "PixelPal",
+      "kind": "fee",
+      "usd": -3.86,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "PixelPal",
+      "kind": "tax",
+      "usd": -0.51,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "PixelPal",
+      "kind": "charge",
+      "usd": 21.78,
+      "purchases": 22,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "PixelPal",
+      "kind": "fee",
+      "usd": -3.27,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "PixelPal",
+      "kind": "tax",
+      "usd": -0.44,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "PixelPal",
+      "kind": "charge",
+      "usd": 14.85,
+      "purchases": 15,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "PixelPal",
+      "kind": "fee",
+      "usd": -2.23,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "PixelPal",
+      "kind": "tax",
+      "usd": -0.3,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "PixelPal",
+      "kind": "charge",
+      "usd": 8.91,
+      "purchases": 9,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "PixelPal",
+      "kind": "fee",
+      "usd": -1.34,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "PixelPal",
+      "kind": "tax",
+      "usd": -0.18,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "PixelPal",
+      "kind": "charge",
+      "usd": 0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "PixelPal",
+      "kind": "fee",
+      "usd": -0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "PixelPal",
+      "kind": "tax",
+      "usd": -0.0,
+      "purchases": 0,
+      "events": 0
+    }
+  ],
+  "releases": [
+    {
+      "app": "PixelPal",
+      "version": "2.4",
+      "date": "2026-08-15",
+      "note": "Redesigned home screen"
+    }
+  ]
+}
