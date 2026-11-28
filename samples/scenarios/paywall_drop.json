@@ -1,0 +1,197 @@
+{
+  "name": "paywall_drop",
+  "synthetic": true,
+  "description": "ClipCraft's October paywall change cuts purchases in half and refunds spike.",
+  "rows": [
+    {
+      "month": "2026-05",
+      "app": "ClipCraft",
+      "kind": "charge",
+      "usd": 139.6,
+      "purchases": 40,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "ClipCraft",
+      "kind": "fee",
+      "usd": -20.94,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "ClipCraft",
+      "kind": "tax",
+      "usd": -2.79,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "ClipCraft",
+      "kind": "charge",
+      "usd": 146.58,
+      "purchases": 42,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "ClipCraft",
+      "kind": "fee",
+      "usd": -21.99,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "ClipCraft",
+      "kind": "tax",
+      "usd": -2.93,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "ClipCraft",
+      "kind": "refund",
+      "usd": -3.49,
+      "purchases": 0,
+      "events": 1
+    },
+    {
+      "month": "2026-07",
+      "app": "ClipCraft",
+      "kind": "charge",
+      "usd": 143.09,
+      "purchases": 41,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "ClipCraft",
+      "kind": "fee",
+      "usd": -21.46,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "ClipCraft",
+      "kind": "tax",
+      "usd": -2.86,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "ClipCraft",
+      "kind": "charge",
+      "usd": 150.07,
+      "purchases": 43,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "ClipCraft",
+      "kind": "fee",
+      "usd": -22.51,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "ClipCraft",
+      "kind": "tax",
+      "usd": -3.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "ClipCraft",
+      "kind": "refund",
+      "usd": -3.49,
+      "purchases": 0,
+      "events": 1
+    },
+    {
+      "month": "2026-09",
+      "app": "ClipCraft",
+      "kind": "charge",
+      "usd": 153.56,
+      "purchases": 44,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "ClipCraft",
+      "kind": "fee",
+      "usd": -23.03,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "ClipCraft",
+      "kind": "tax",
+      "usd": -3.07,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "ClipCraft",
+      "kind": "refund",
+      "usd": -6.98,
+      "purchases": 0,
+      "events": 2
+    },
+    {
+      "month": "2026-10",
+      "app": "ClipCraft",
+      "kind": "charge",
+      "usd": 59.33,
+      "purchases": 17,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "ClipCraft",
+      "kind": "fee",
+      "usd": -8.9,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "ClipCraft",
+      "kind": "tax",
+      "usd": -1.19,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "ClipCraft",
+      "kind": "refund",
+      "usd": -13.96,
+      "purchases": 0,
+      "events": 4
+    }
+  ],
+  "releases": [
+    {
+      "app": "ClipCraft",
+      "version": "3.8",
+      "date": "2026-07-12",
+      "note": "New onboarding"
+    },
+    {
+      "app": "ClipCraft",
+      "version": "4.0",
+      "date": "2026-10-06",
+      "note": "Stricter paywall, weekly plan removed"
+    }
+  ]
+}
