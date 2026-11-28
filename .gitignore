@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# Play earnings exports contain buyer details. Never commit them.
+inbox/
+state/
+out/
+*.zip
+*.csv
+.env
