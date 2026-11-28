@@ -12,6 +12,8 @@
 from __future__ import annotations
 
 import argparse
+import json
+import os
 import datetime as dt
 import hashlib
 import shutil
@@ -53,6 +55,8 @@ def cmd_ingest(args) -> None:
     for _, message in rejected[:10]:
         print(f"rejected: {message}")
     total = earnings.save_rows(valid) if valid else 0
+    Path(CONFIG.state_dir).mkdir(parents=True, exist_ok=True)
+    (Path(CONFIG.state_dir) / "source.txt").write_text("play")
     months = sorted({r.month for r in valid})
     print(f"{len(valid)} totals loaded for months {', '.join(months) or 'none'}; {total} stored.")
 
@@ -84,10 +88,18 @@ def cmd_brief(_args) -> None:
         for a in s["alerts"]:
             print(f"   ALERT  {a}")
 
-    _raw, notes = earnings.read_folder()
+    marker = Path(CONFIG.state_dir) / "source.txt"
+    source_name = marker.read_text().strip() if marker.exists() else "play"
+    if source_name.startswith("scenario:"):
+        scenario = source_name.split(":", 1)[1]
+        notes = [f"Demo scenario '{scenario}': fictional apps and numbers, not real revenue."]
+        source = f"SYNTHETIC demo data ({scenario}), not real revenue"
+    else:
+        _raw, notes = earnings.read_folder()
+        source = "Google Play earnings reports, in USD"
     narr = brief.narrative(summaries)
-    md = brief.render(summaries, notes, narr)
-    page = dashboard.render(summaries, memory.releases(), narr)
+    md = brief.render(summaries, notes, narr, source)
+    page = dashboard.render(summaries, memory.releases(), narr, source)
     out = Path(CONFIG.out_dir)
     out.mkdir(parents=True, exist_ok=True)
     stamp = time.strftime("%Y%m%d-%H%M%S")
@@ -107,6 +119,10 @@ def cmd_brief(_args) -> None:
                      f"{'; '.join(s['alerts']) or 'none'}."),
         })
 
+    if os.getenv("PULSE_NO_UPLOAD"):
+        print("Box upload skipped (PULSE_NO_UPLOAD is set).")
+        print(f"Dashboard saved locally: {html_path}")
+        return
     for file_path, data in ((path, md.encode()), (html_path, page.encode())):
         try:
             result = box.upload_brief(file_path.name, data)
@@ -117,13 +133,44 @@ def cmd_brief(_args) -> None:
     print(f"Dashboard saved locally: {html_path}")
 
 
-def cmd_load_sample(_args) -> None:
-    """Load the published monthly totals so judges can run brief without Play data."""
-    src = Path("samples/earnings_totals.json")
-    dst = Path(CONFIG.state_dir) / "earnings.json"
-    dst.parent.mkdir(parents=True, exist_ok=True)
-    dst.write_text(src.read_text())
-    print(f"Loaded {len(earnings.load_rows())} monthly totals from {src}.")
+SCENARIO_DIR = Path("samples/scenarios")
+
+
+def _scenario_file(name: str) -> Path:
+    return Path("samples/earnings_totals.json") if name == "real" else SCENARIO_DIR / f"{name}.json"
+
+
+def cmd_scenarios(_args) -> None:
+    print("real            your own Play totals, June to October 2026 (not synthetic)")
+    for p in sorted(SCENARIO_DIR.glob("*.json")):
+        print(f"{p.stem:<15} {json.loads(p.read_text())['description']}")
+
+
+def cmd_load_sample(args) -> None:
+    """Load monthly totals and release notes so judges can run brief without any Play account."""
+    src = _scenario_file(args.scenario)
+    if not src.exists():
+        print(f"Unknown scenario '{args.scenario}'. Run: python -m pulse.cli scenarios")
+        return
+    data = json.loads(src.read_text())
+    rows = data if isinstance(data, list) else data["rows"]
+    releases = [] if isinstance(data, list) else data.get("releases", [])
+    state = Path(CONFIG.state_dir)
+    state.mkdir(parents=True, exist_ok=True)
+    (state / "earnings.json").write_text(json.dumps(rows, indent=2))
+    memory_records = []
+    for rel in releases:
+        memory_records.append({
+            "id": hashlib.sha1(f"{rel['app']}|{rel['version']}".encode()).hexdigest()[:16],
+            "kind": "release",
+            **rel,
+            "text": f"{rel['app']} release {rel['version']} on {rel['date']}: {rel['note']}",
+        })
+    (state / "memory.json").write_text(json.dumps(memory_records, indent=2))
+    (state / "source.txt").write_text("play" if args.scenario == "real" else f"scenario:{args.scenario}")
+    apps = sorted({r["app"] for r in rows})
+    print(f"Loaded '{args.scenario}': {len(rows)} monthly totals, {len(releases)} releases, "
+          f"apps: {', '.join(apps)}.")
 
 
 def cmd_recall(args) -> None:
@@ -160,7 +207,10 @@ def main() -> None:
     rel.add_argument("note")
     rel.add_argument("--date")
     rel.set_defaults(func=cmd_release)
-    sub.add_parser("load-sample", help="use the published monthly totals").set_defaults(func=cmd_load_sample)
+    ls = sub.add_parser("load-sample", help="load a demo scenario or your real totals")
+    ls.add_argument("--scenario", default="real")
+    ls.set_defaults(func=cmd_load_sample)
+    sub.add_parser("scenarios", help="list demo scenarios").set_defaults(func=cmd_scenarios)
     sub.add_parser("brief").set_defaults(func=cmd_brief)
     rec = sub.add_parser("recall")
     rec.add_argument("question")
