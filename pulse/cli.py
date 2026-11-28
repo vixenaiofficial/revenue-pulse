@@ -117,6 +117,15 @@ def cmd_brief(_args) -> None:
     print(f"Dashboard saved locally: {html_path}")
 
 
+def cmd_load_sample(_args) -> None:
+    """Load the published monthly totals so judges can run brief without Play data."""
+    src = Path("samples/earnings_totals.json")
+    dst = Path(CONFIG.state_dir) / "earnings.json"
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    dst.write_text(src.read_text())
+    print(f"Loaded {len(earnings.load_rows())} monthly totals from {src}.")
+
+
 def cmd_recall(args) -> None:
     hits = memory.recall(args.question)
     if not hits:
@@ -151,6 +160,7 @@ def main() -> None:
     rel.add_argument("note")
     rel.add_argument("--date")
     rel.set_defaults(func=cmd_release)
+    sub.add_parser("load-sample", help="use the published monthly totals").set_defaults(func=cmd_load_sample)
     sub.add_parser("brief").set_defaults(func=cmd_brief)
     rec = sub.add_parser("recall")
     rec.add_argument("question")
