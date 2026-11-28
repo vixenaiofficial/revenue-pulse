@@ -1,0 +1,186 @@
+[
+  {
+    "month": "2026-06",
+    "app": "ClipGrab",
+    "kind": "charge",
+    "usd": 5.9,
+    "purchases": 6,
+    "events": 0
+  },
+  {
+    "month": "2026-06",
+    "app": "ClipGrab",
+    "kind": "fee",
+    "usd": -0.88,
+    "purchases": 0,
+    "events": 0
+  },
+  {
+    "month": "2026-06",
+    "app": "ClipGrab",
+    "kind": "tax",
+    "usd": -0.05,
+    "purchases": 0,
+    "events": 0
+  },
+  {
+    "month": "2026-07",
+    "app": "ClipGrab",
+    "kind": "charge",
+    "usd": 122.84,
+    "purchases": 24,
+    "events": 0
+  },
+  {
+    "month": "2026-07",
+    "app": "ClipGrab",
+    "kind": "fee",
+    "usd": -16.91,
+    "purchases": 0,
+    "events": 0
+  },
+  {
+    "month": "2026-07",
+    "app": "ClipGrab",
+    "kind": "tax",
+    "usd": -1.02,
+    "purchases": 0,
+    "events": 0
+  },
+  {
+    "month": "2026-07",
+    "app": "ClipGrab",
+    "kind": "refund",
+    "usd": -10.15,
+    "purchases": 0,
+    "events": 1
+  },
+  {
+    "month": "2026-07",
+    "app": "Unattributed",
+    "kind": "tax",
+    "usd": -2.26,
+    "purchases": 0,
+    "events": 0
+  },
+  {
+    "month": "2026-08",
+    "app": "ClipGrab",
+    "kind": "charge",
+    "usd": 104.07,
+    "purchases": 28,
+    "events": 0
+  },
+  {
+    "month": "2026-08",
+    "app": "ClipGrab",
+    "kind": "fee",
+    "usd": -14.13,
+    "purchases": 0,
+    "events": 0
+  },
+  {
+    "month": "2026-08",
+    "app": "ClipGrab",
+    "kind": "tax",
+    "usd": -0.69,
+    "purchases": 0,
+    "events": 0
+  },
+  {
+    "month": "2026-08",
+    "app": "ClipGrab",
+    "kind": "refund",
+    "usd": -9.79,
+    "purchases": 0,
+    "events": 1
+  },
+  {
+    "month": "2026-08",
+    "app": "Unattributed",
+    "kind": "tax",
+    "usd": -0.24,
+    "purchases": 0,
+    "events": 0
+  },
+  {
+    "month": "2026-09",
+    "app": "ClipGrab",
+    "kind": "charge",
+    "usd": 56.02,
+    "purchases": 20,
+    "events": 0
+  },
+  {
+    "month": "2026-09",
+    "app": "ClipGrab",
+    "kind": "fee",
+    "usd": -8.39,
+    "purchases": 0,
+    "events": 0
+  },
+  {
+    "month": "2026-09",
+    "app": "ClipGrab",
+    "kind": "tax",
+    "usd": -0.43,
+    "purchases": 0,
+    "events": 0
+  },
+  {
+    "month": "2026-09",
+    "app": "VibeCheck",
+    "kind": "charge",
+    "usd": 4.32,
+    "purchases": 1,
+    "events": 0
+  },
+  {
+    "month": "2026-09",
+    "app": "VibeCheck",
+    "kind": "fee",
+    "usd": -0.65,
+    "purchases": 0,
+    "events": 0
+  },
+  {
+    "month": "2026-10",
+    "app": "ClipGrab",
+    "kind": "charge",
+    "usd": 161.19,
+    "purchases": 32,
+    "events": 0
+  },
+  {
+    "month": "2026-10",
+    "app": "ClipGrab",
+    "kind": "fee",
+    "usd": -21.7,
+    "purchases": 0,
+    "events": 0
+  },
+  {
+    "month": "2026-10",
+    "app": "ClipGrab",
+    "kind": "tax",
+    "usd": -1.13,
+    "purchases": 0,
+    "events": 0
+  },
+  {
+    "month": "2026-10",
+    "app": "ClipGrab",
+    "kind": "chargeback",
+    "usd": -6.99,
+    "purchases": 0,
+    "events": 1
+  },
+  {
+    "month": "2026-10",
+    "app": "ClipGrab",
+    "kind": "refund",
+    "usd": -9.4,
+    "purchases": 0,
+    "events": 1
+  }
+]
