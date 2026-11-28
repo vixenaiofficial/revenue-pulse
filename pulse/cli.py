@@ -54,6 +54,10 @@ def cmd_ingest(args) -> None:
     valid, rejected = validate_rows(raw)
     for _, message in rejected[:10]:
         print(f"rejected: {message}")
+    if valid:
+        # Play exports are cumulative, so the inbox is the full truth. Replace stored totals
+        # instead of merging, so demo data can never mix into real numbers.
+        earnings.STORE.unlink(missing_ok=True)
     total = earnings.save_rows(valid) if valid else 0
     Path(CONFIG.state_dir).mkdir(parents=True, exist_ok=True)
     (Path(CONFIG.state_dir) / "source.txt").write_text("play")
