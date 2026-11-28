@@ -34,12 +34,13 @@ def narrative(summaries: list[dict]) -> str:
         return ""
 
 
-def render(summaries: list[dict], notes: list[str], narr: str) -> str:
+def render(summaries: list[dict], notes: list[str], narr: str,
+           source: str = "Google Play earnings reports, in USD") -> str:
     stamp = time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())
     lines = [
         "# Revenue Pulse",
         f"**Generated:** {stamp}  ",
-        "**Source:** Google Play earnings reports, in USD. Installs and uninstalls are not in these "
+        f"**Source:** {source}. Installs and uninstalls are not in these "
         "reports, so they are not shown.",
         "",
     ]
