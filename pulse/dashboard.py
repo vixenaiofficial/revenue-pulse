@@ -46,7 +46,8 @@ def _status(s: dict) -> tuple[str, str]:
     return "green", "Healthy"
 
 
-def render(summaries: list[dict], releases: list[dict], narr: str) -> str:
+def render(summaries: list[dict], releases: list[dict], narr: str,
+           source: str = "Google Play earnings reports, in USD") -> str:
     e = html.escape
     stamp = time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())
     cards = []
@@ -84,7 +85,7 @@ def render(summaries: list[dict], releases: list[dict], narr: str) -> str:
         "<title>Revenue Pulse</title>"
         f"<style>{STYLE}</style></head><body>"
         "<h1>Revenue Pulse</h1>"
-        f"<div class='sub'>Generated {stamp}. Google Play earnings, USD. "
+        f"<div class='sub'>Generated {stamp}. {e(source)}. "
         "Installs are not in these reports.</div>"
         f"{note}<div class='grid'>{''.join(cards)}</div>"
         f"<section class='note'><h3>Releases logged</h3><ul>{release_items}</ul></section>"
