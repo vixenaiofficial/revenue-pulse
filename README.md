@@ -37,3 +37,14 @@ python -m pytest -q
 | `BOX_FOLDER_ID` | `0` | Box folder for briefs |
 | `ALERT_PCT` | `20` | change that raises an alert |
 | `OLLAMA_URL` | empty | optional 3-sentence note at the top of the brief |
+
+## Try it without Play data
+
+The real Play Console exports contain buyer details, so they are not in this repo. Instead, `samples/earnings_totals.json` holds the monthly totals only (app, month, amounts, and counts). To run the full brief without any Play data:
+
+```bash
+python -m pulse.cli load-sample
+python -m pulse.cli brief
+```
+
+The brief and dashboard are written to `out/`. Box and Pinecone still need your own connectors to upload and recall.
