@@ -1,0 +1,159 @@
+{
+  "name": "new_app",
+  "synthetic": true,
+  "description": "A brand-new app with one month of data, so the brief explains there is no trend yet.",
+  "rows": [
+    {
+      "month": "2026-05",
+      "app": "Quizly",
+      "kind": "charge",
+      "usd": 0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "Quizly",
+      "kind": "fee",
+      "usd": -0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-05",
+      "app": "Quizly",
+      "kind": "tax",
+      "usd": -0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "Quizly",
+      "kind": "charge",
+      "usd": 0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "Quizly",
+      "kind": "fee",
+      "usd": -0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-06",
+      "app": "Quizly",
+      "kind": "tax",
+      "usd": -0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "Quizly",
+      "kind": "charge",
+      "usd": 0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "Quizly",
+      "kind": "fee",
+      "usd": -0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-07",
+      "app": "Quizly",
+      "kind": "tax",
+      "usd": -0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "Quizly",
+      "kind": "charge",
+      "usd": 0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "Quizly",
+      "kind": "fee",
+      "usd": -0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-08",
+      "app": "Quizly",
+      "kind": "tax",
+      "usd": -0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "Quizly",
+      "kind": "charge",
+      "usd": 0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "Quizly",
+      "kind": "fee",
+      "usd": -0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-09",
+      "app": "Quizly",
+      "kind": "tax",
+      "usd": -0.0,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "Quizly",
+      "kind": "charge",
+      "usd": 17.43,
+      "purchases": 7,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "Quizly",
+      "kind": "fee",
+      "usd": -2.61,
+      "purchases": 0,
+      "events": 0
+    },
+    {
+      "month": "2026-10",
+      "app": "Quizly",
+      "kind": "tax",
+      "usd": -0.35,
+      "purchases": 0,
+      "events": 0
+    }
+  ],
+  "releases": [
+    {
+      "app": "Quizly",
+      "version": "1.0",
+      "date": "2026-10-02",
+      "note": "Launch"
+    }
+  ]
+}
